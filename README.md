@@ -38,3 +38,5 @@ Replace `index.html` with the new build, bump the version in `app/package.json`,
 In-game design for the Solitaire, Poker and Blackjack games. Source lives in `theme-src/` (`theme.css`, `theme.js`, subsetted fonts). After editing it, run `python3 theme-src/build.py` to write it into `index.html`, then bump the version in `sw.js`.
 
 _Moved here from JORJ1989/split (games/play-something). Open `index.html` or the GitHub Pages site._
+
+The source-build workflows from the original app were removed: this repo is served as plain static files (Settings > Pages > Deploy from a branch > main, root).
