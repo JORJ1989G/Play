@@ -40,4 +40,4 @@ In-game design for the Solitaire, Poker and Blackjack games. Source lives in `th
 ## Shared improvement layer
 Accessibility, layout and robustness fixes for all games and the home screen live in `src/` (`store.js`, `early.js`, `game.js`, `game.css`, `hub.js`). After editing, run `python3 src/build.py` to write them into `index.html`, then bump the version in `sw.js`.
 
-_Source folder `playsomething` from JORJ1989/split (app v1.4.2). The Actions deploy workflows were removed; this repo is served as plain static files (Pages: Deploy from a branch, main, root)._
+_Source folder `playsomething` from JORJ1989/split (in-app version 1.4.3, build 2026-12-01). The Actions deploy workflows were removed; this repo is served as plain static files (Pages: Deploy from a branch, main, root)._
