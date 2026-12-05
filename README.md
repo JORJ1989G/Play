@@ -11,7 +11,7 @@
 ## Build the downloadable apps
 Push a version tag — GitHub builds everything and attaches it to a Release:
 ```
-git tag v1.4.1 && git push origin v1.4.1
+git tag v1.3.0 && git push origin v1.3.0
 ```
 (or run **Build apps and release** manually from the Actions tab).
 
@@ -37,7 +37,6 @@ Replace `index.html` with the new build, bump the version in `app/package.json`,
 ## Card Room theme
 In-game design for the Solitaire, Poker and Blackjack games. Source lives in `theme-src/` (`theme.css`, `theme.js`, subsetted fonts). After editing it, run `python3 theme-src/build.py` to write it into `index.html`, then bump the version in `sw.js`.
 
-## Shared improvement layer
-Accessibility, layout and robustness fixes for all games and the home screen live in `src/` (`store.js`, `early.js`, `game.js`, `game.css`, `hub.js`). After editing, run `python3 src/build.py` to write them into `index.html`, then bump the version in `sw.js`.
+_Moved here from JORJ1989/split (games/play-something). Open `index.html` or the GitHub Pages site._
 
-_Source folder `playsomething` from JORJ1989/split (in-app version 1.4.3, build 2026-12-01). The Actions deploy workflows were removed; this repo is served as plain static files (Pages: Deploy from a branch, main, root)._
+The source-build workflows from the original app were removed: this repo is served as plain static files (Settings > Pages > Deploy from a branch > main, root).
